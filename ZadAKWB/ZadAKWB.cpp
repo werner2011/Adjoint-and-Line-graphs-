@@ -159,8 +159,7 @@ bool Czy_Adjoint(const Graf& G) {
 		return false;
 	}
 	for (int i = 0; i < G.n; ++i) { 
-		const auto& A = G.wierzcholki[i].nastepniki; 
-										 
+		const auto& A = G.wierzcholki[i].nastepniki; 			 
 		for (int j = i + 1; j < G.n; ++j) { 
 			const auto& B = G.wierzcholki[j].nastepniki; 
 			/*
@@ -346,7 +345,6 @@ int main() {
 		else {
 			cout << " Liniowy: FALSE" << endl;
 		}
-
 		cout << "\nGRAF ORYGINALNY H:\n";
 		cout << "Etykieta | u --> v\n";
 		cout << "-----------------\n";
@@ -364,6 +362,5 @@ int main() {
 		cout << "  adjoint: FALSE\n";
 		cout << "  line: FALSE\n";
 	}
-
 	return 0;
 }
